@@ -1,0 +1,4 @@
+capstone
+zstandard
+payload_dumper
+pyelftools
