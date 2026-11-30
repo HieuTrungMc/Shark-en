@@ -110,7 +110,7 @@ both devices.
 
 ## Supported devices
 
-> Grouped by parent company, then sub-brand, then newest to oldest within each brand. Oplus covers OnePlus and OPPO; Realme is listed separately.
+> Grouped by parent company, then sub-brand, then newest to oldest within each brand. Oplus covers OnePlus, OPPO, and Realme.
 
 ### Oplus
 
@@ -153,7 +153,7 @@ both devices.
 | OPPO Pad Mini (OPD2515) | ColorOS 16/17 | `6.12.69-android16-6-g242e1a07f878-ab15865446-4k`<br>`6.12.69-android16-6-g5fd39602326e-ab16372235-4k`<br>`6.12.58-android16-6-g7704a1ae279b-ab15213644-4k` |
 | OPPO Pad4 Pro (OPD2409) | ColorOS 17 | `6.6.118-android15-8-gc4127a25dcf3-ab15863337-4k` |
 
-### Realme
+#### Realme
 
 | Device | System | Full kernel version |
 | --- | --- | --- |
